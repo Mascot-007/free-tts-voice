@@ -1,0 +1,5 @@
+name: "free_tts_voice"
+title: "免费语音条（Edge 神经语音）"
+description: "Fish Audio 免费档结束后的免费 TTS 替代：用微软 Edge 神经音色（晓晓/晓伊）生成中文语音条，无 Key 无费用，用户要免费语音、试听或换音色时使用。"
+category: "Work and knowledge"
+include_in_prompt: true
